@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Purple Love Collection — premium suits, shirts, shoes, watches, belts and accessories in Winneba, Ghana.">
+  <title>Purple Love Collection | Wear the Love, Wear the Royalty</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">PREMIUM FASHION • WINNEBA, GHANA • ORDER VIA WHATSAPP</div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Purple Love Collection home">
+      <img src="assets/logo.jpeg" alt="Purple Love Collection logo">
+    </a>
+    <button class="menu-toggle" aria-label="Open menu">☰</button>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-order" href="https://wa.me/233538869884?text=Hello%20Purple%20Love%20Collection%2C%20I%27d%20like%20to%20make%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">THE ROYAL EDIT</span>
+        <h1>Wear the Love.<br><em>Wear the Royalty.</em></h1>
+        <p>Elevated fashion for the modern gentleman and every occasion that deserves a distinguished look.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#featured">Shop the Collection</a>
+          <a class="btn btn-outline" href="https://wa.me/233538869884?text=Hello%20Purple%20Love%20Collection%2C%20I%27d%20like%20to%20shop." target="_blank" rel="noopener">Chat With Us</a>
+        </div>
+        <div class="trust-row">
+          <span>✓ Quality styles</span><span>✓ Campus-friendly ordering</span><span>✓ Winneba pickup</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="gold-ring"></div>
+        <img src="assets/suit-05.jpeg" alt="Premium brown double-breasted suit">
+        <div class="hero-tag"><small>FEATURED LOOK</small><strong>Executive Double-Breasted</strong></div>
+      </div>
+    </section>
+
+    <section id="collections" class="section collections">
+      <div class="section-head">
+        <div><span class="eyebrow">SHOP BY CATEGORY</span><h2>Curated for your style.</h2></div>
+        <p>Start with our signature suits and grow your wardrobe with carefully selected accessories.</p>
+      </div>
+      <div class="category-grid">
+        <a class="category-card large" href="#featured"><span>01</span><h3>Suits</h3><p>Single-breasted, double-breasted & 3-piece styles.</p></a>
+        <a class="category-card" href="#featured"><span>02</span><h3>Shirts</h3><p>Clean, polished essentials.</p></a>
+        <a class="category-card" href="#featured"><span>03</span><h3>Shoes</h3><p>Complete the royal look.</p></a>
+        <a class="category-card" href="#featured"><span>04</span><h3>Watches</h3><p>Statement accessories.</p></a>
+        <a class="category-card" href="#featured"><span>05</span><h3>Belts & More</h3><p>The finishing details matter.</p></a>
+      </div>
+    </section>
+
+    <section id="featured" class="section products">
+      <div class="section-head centered">
+        <span class="eyebrow">SIGNATURE COLLECTION</span>
+        <h2>Featured suits</h2>
+        <p>Browse the current selection. Message us for sizes, availability and pricing.</p>
+      </div>
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-01.jpeg" alt="Brown double-breasted suit with blue patterned tie"></div>
+          <div class="product-info"><span>DOUBLE-BREASTED</span><h3>Executive Brown</h3><p>Classic brown texture with a refined blue tie.</p><button onclick="order('Executive Brown')">Order this look →</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-02.jpeg" alt="Grey double-breasted suit with striped tie"></div>
+          <div class="product-info"><span>DOUBLE-BREASTED</span><h3>Regal Grey</h3><p>A versatile grey statement for formal occasions.</p><button onclick="order('Regal Grey')">Order this look →</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-03.jpeg" alt="Gold tan double-breasted suit"></div>
+          <div class="product-info"><span>STATEMENT SUIT</span><h3>Royal Gold</h3><p>Warm gold tones designed to stand out.</p><button onclick="order('Royal Gold')">Order this look →</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-04.jpeg" alt="Pink double-breasted suit"></div>
+          <div class="product-info"><span>STATEMENT SUIT</span><h3>Love Pink</h3><p>A confident colour for memorable entrances.</p><button onclick="order('Love Pink')">Order this look →</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-05.jpeg" alt="Mint green three-piece suit"></div>
+          <div class="product-info"><span>THREE-PIECE</span><h3>Royal Mint</h3><p>Fresh, elegant and tailored for distinction.</p><button onclick="order('Royal Mint')">Order this look →</button></div>
+        </article>
+        <article class="product-card">
+          <div class="product-image"><img src="assets/suit-06.jpeg" alt="Brown suit with beige trousers and briefcase"></div>
+          <div class="product-info"><span>FULL LOOK</span><h3>Executive Heritage</h3><p>A complete polished look for work and special events.</p><button onclick="order('Executive Heritage')">Order this look →</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="about-image"><img src="assets/suit-03.jpeg" alt="Purple Love Collection premium suit"></div>
+      <div class="about-copy">
+        <span class="eyebrow">ABOUT PURPLE LOVE</span>
+        <h2>Style that feels like royalty.</h2>
+        <p>Purple Love Collection is a fashion brand built around confidence, elegance and personal expression. We bring together standout suits and the essential pieces that complete a sophisticated wardrobe.</p>
+        <div class="about-points">
+          <div><strong>01</strong><span><b>Curated fashion</b> — styles selected to make a lasting impression.</span></div>
+          <div><strong>02</strong><span><b>Easy ordering</b> — message us directly to confirm sizes and availability.</span></div>
+          <div><strong>03</strong><span><b>Winneba convenience</b> — pickup at UEW North Campus.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <span class="eyebrow">READY TO UPGRADE YOUR LOOK?</span>
+        <h2>Your next royal look is one message away.</h2>
+      </div>
+      <a class="btn btn-light" href="https://wa.me/233538869884?text=Hello%20Purple%20Love%20Collection%2C%20I%27d%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand">
+      <img src="assets/logo.jpeg" alt="Purple Love Collection">
+      <p>Wear the Love, Wear the Royalty.</p>
+    </div>
+    <div class="footer-col"><h4>Contact</h4><a href="tel:+233591528935">059 152 8935</a><a href="https://wa.me/233538869884" target="_blank" rel="noopener">WhatsApp: 053 886 9884</a></div>
+    <div class="footer-col"><h4>Location</h4><p>UEW North Campus<br>Winneba, Central Region<br>Ghana</p></div>
+    <div class="footer-col"><h4>Explore</h4><a href="#featured">Suits</a><a href="#collections">Collections</a><a href="#about">About Us</a></div>
+    <div class="copyright">© <span id="year"></span> Purple Love Collection. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
